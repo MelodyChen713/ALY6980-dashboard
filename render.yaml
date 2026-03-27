@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: aly6980-ai-dashboard
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:server
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: DATA_PATH
+        value: /opt/render/project/src/file/simulated_data_w7.csv

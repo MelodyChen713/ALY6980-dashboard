@@ -1,0 +1,126 @@
+.dashboard-shell {
+  background:
+    radial-gradient(circle at top left, rgba(55, 114, 255, 0.10), transparent 28%),
+    radial-gradient(circle at top right, rgba(97, 219, 170, 0.10), transparent 22%),
+    linear-gradient(180deg, #f5f8fc 0%, #eef3f9 100%);
+  min-height: 100vh;
+}
+
+.hero-card {
+  background: linear-gradient(135deg, #173a63 0%, #24598f 55%, #3570b3 100%);
+  border: 0;
+  border-radius: 20px;
+  color: #ffffff;
+}
+
+.hero-eyebrow,
+.insight-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.hero-eyebrow {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.hero-subtitle {
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 880px;
+  margin-bottom: 0;
+}
+
+.filter-card,
+.coverage-card,
+.advisor-card,
+.insight-card,
+.viz-card,
+.metric-card {
+  border: 0;
+  border-radius: 18px;
+}
+
+.filter-card,
+.coverage-card,
+.advisor-card,
+.insight-card,
+.viz-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+}
+
+.metric-card {
+  background: linear-gradient(180deg, #ffffff 0%, #f7faff 100%);
+  box-shadow: 0 12px 28px rgba(36, 64, 96, 0.08);
+}
+
+.metric-card h3 {
+  color: #173a63;
+  font-weight: 700;
+}
+
+.dashboard-tabs .nav-link {
+  border: 0;
+  border-radius: 999px;
+  margin-right: 0.5rem;
+  color: #46607a;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.dashboard-tabs .nav-link.active {
+  background: #24598f;
+  color: #ffffff;
+  box-shadow: 0 10px 20px rgba(36, 89, 143, 0.24);
+}
+
+.insight-card {
+  background: linear-gradient(180deg, #f9fbff 0%, #eef4fb 100%);
+  box-shadow: 0 14px 30px rgba(36, 64, 96, 0.08);
+}
+
+.insight-eyebrow {
+  color: #24598f;
+  margin-bottom: 0.4rem;
+}
+
+.insight-markdown,
+.advisor-markdown {
+  background: #f7faff;
+  border: 1px solid #dbe6f3;
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  line-height: 1.55;
+}
+
+.insight-markdown p,
+.advisor-markdown p {
+  margin-bottom: 0.55rem;
+}
+
+.insight-markdown ul,
+.advisor-markdown ul {
+  padding-left: 1.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.viz-card .js-plotly-plot,
+.viz-card .plotly,
+.viz-card .dash-graph {
+  min-height: 420px;
+}
+
+.advisor-button,
+#apply-filters-btn {
+  border-radius: 999px;
+  padding-left: 1.15rem;
+  padding-right: 1.15rem;
+  font-weight: 700;
+}
+
+textarea,
+.dash-dropdown,
+.DateInput_input {
+  border-radius: 12px !important;
+}
